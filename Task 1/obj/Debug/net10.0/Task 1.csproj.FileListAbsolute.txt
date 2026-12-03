@@ -1,0 +1,15 @@
+D:\projects\2D Arrays Homework 4\Task 1\bin\Debug\net10.0\Task 1.exe
+D:\projects\2D Arrays Homework 4\Task 1\bin\Debug\net10.0\Task 1.deps.json
+D:\projects\2D Arrays Homework 4\Task 1\bin\Debug\net10.0\Task 1.runtimeconfig.json
+D:\projects\2D Arrays Homework 4\Task 1\bin\Debug\net10.0\Task 1.dll
+D:\projects\2D Arrays Homework 4\Task 1\bin\Debug\net10.0\Task 1.pdb
+D:\projects\2D Arrays Homework 4\Task 1\obj\Debug\net10.0\Task 1.GeneratedMSBuildEditorConfig.editorconfig
+D:\projects\2D Arrays Homework 4\Task 1\obj\Debug\net10.0\Task 1.AssemblyInfoInputs.cache
+D:\projects\2D Arrays Homework 4\Task 1\obj\Debug\net10.0\Task 1.AssemblyInfo.cs
+D:\projects\2D Arrays Homework 4\Task 1\obj\Debug\net10.0\Task 1.csproj.CoreCompileInputs.cache
+D:\projects\2D Arrays Homework 4\Task 1\obj\Debug\net10.0\Task 1.sourcelink.json
+D:\projects\2D Arrays Homework 4\Task 1\obj\Debug\net10.0\Task 1.dll
+D:\projects\2D Arrays Homework 4\Task 1\obj\Debug\net10.0\refint\Task 1.dll
+D:\projects\2D Arrays Homework 4\Task 1\obj\Debug\net10.0\Task 1.pdb
+D:\projects\2D Arrays Homework 4\Task 1\obj\Debug\net10.0\Task 1.genruntimeconfig.cache
+D:\projects\2D Arrays Homework 4\Task 1\obj\Debug\net10.0\ref\Task 1.dll
